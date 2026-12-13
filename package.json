@@ -10,7 +10,7 @@
     "electron-log": "^3.0.8",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "update-electron-app": "^1.2.0"
+    "update-electron-app": "^3.3.0"
   },
   "devDependencies": {
     "concurrently": "4.1.2",
